@@ -26,8 +26,8 @@ class MedianTest : FreeSpec({
         median(listOf(10f,20f)) shouldBe 15f
     }
 
-    "Median of 25 for list (50,10,25)" {
-        median(listOf(50f,10f,25f)) shouldBe 25f
+    "Median of 25 for list (25,5,12.5)" {
+        median(listOf(25f,5f,12.5f)) shouldBe 12.5f
     }
 
     "Median of 20 for list (50,25,10,15)" {
